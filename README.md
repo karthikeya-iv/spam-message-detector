@@ -85,7 +85,7 @@ The confusion matrix (actual rows; predicted columns in order `not_spam`, `spam`
 
 ## Data and model files
 
-Put a properly licensed labeled dataset in `data/` when completing the data-preparation stage. Local CSV data and model artifacts are ignored by Git so they are not accidentally published. Record the dataset source and license in the project documentation before using or sharing it.
+The UCI corpus, prepared train/test splits, and trained model are included in this repository. The `.venv`, local feedback file, and temporary logs remain excluded. Dataset attribution and license details are in [data/README.md](data/README.md).
 
 See [PROJECT_BRIEF.md](PROJECT_BRIEF.md) for the scope, success goals, and privacy principles.
 

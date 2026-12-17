@@ -8,8 +8,12 @@ venv/
 data/*
 !data/README.md
 !data/.gitkeep
+!data/SMSSpamCollection
+!data/train.csv
+!data/test.csv
 models/*
 !models/.gitkeep
+!models/spam_classifier.joblib
 
 # Local environment files
 .env
