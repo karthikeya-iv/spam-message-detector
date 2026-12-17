@@ -1,0 +1,18 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data and trained model artifacts (may contain sensitive data)
+data/*
+!data/README.md
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# Local environment files
+.env
+.DS_Store
+Thumbs.db
+work-*.log
